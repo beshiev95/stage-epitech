@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Légendes de l'UFC</title>
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{
+      font-family: 'Inter', sans-serif;
+      background: linear-gradient(135deg, #071530, #0d213d, #112b4d);
+      color:#e9f1ff;
+      padding-bottom:60px;
+    }
+    header{
+      text-align:center;
+      padding:40px 20px;
+      background:linear-gradient(90deg,#ff5f5f,#ff9966);
+      color:white;
+    }
+    header h1{font-size:42px;font-weight:800;text-shadow:0 3px 8px rgba(0,0,0,0.3)}
+
+    .container{max-width:1100px;margin:auto;padding:20px}
+
+    .search{
+      width:100%;padding:14px;border-radius:8px;border:none;font-size:16px;
+      margin:20px 0;background:#182841;color:white;
+      outline:none;
+    }
+
+    .grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+      gap:22px;
+    }
+
+    .card{
+      background:linear-gradient(180deg,#0e1827,#16263d);
+      padding:18px;
+      border-radius:14px;
+      border:1px solid rgba(255,255,255,0.1);
+      transition:0.3s;
+      box-shadow:0 4px 14px rgba(0,0,0,0.4);
+    }
+    .card:hover{transform:scale(1.03);box-shadow:0 6px 18px rgba(0,0,0,0.5)}
+
+    .card img{
+      width:100%;height:170px;object-fit:cover;border-radius:10px;margin-bottom:12px;
+    }
+
+    .name{font-size:20px;font-weight:700;margin-bottom:6px}
+    .role{color:#ff7f7f;margin-bottom:10px;font-weight:600}
+    .card p{color:#c7d4e6;font-size:15px;line-height:1.4}
+
+    footer{
+      text-align:center;color:#c5c5c5;margin-top:40px;font-size:14px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Légendes de l'UFC</h1>
+</header>
+
+<div class="container">
+
+  <!-- Histoire de l'UFC -->
+  <section class="history" style="margin-bottom:40px;line-height:1.6;color:#dbe7ff;">
+    <h2 style="font-size:28px;margin-bottom:12px;color:#ff9966;">Histoire de l'UFC</h2>
+    <p>L'UFC (Ultimate Fighting Championship) a été fondé en 1993 avec pour objectif initial de déterminer quel style de combat était le plus efficace. Au fil des années, l’organisation a évolué d’un tournoi brutal sans règles strictes vers un sport mondialement reconnu, doté d’un système de poids, de règles unifiées et d’athlètes parmi les plus complets au monde.</p>
+    <br>
+    <p>Grâce à des légendes comme Royce Gracie, Georges St-Pierre, Jon Jones ou Anderson Silva, l’UFC est devenu un phénomène planétaire et le leader du MMA moderne.</p>
+  </section>
+
+  <!-- Combats Célèbres -->
+  <section class="famous-fights" style="margin-bottom:40px;line-height:1.6;color:#dbe7ff;">
+    <h2 style="font-size:28px;margin-bottom:12px;color:#ff9966;">Combats Célèbres</h2>
+    <ul style="margin-left:20px;list-style:disc;">
+      <li><strong>Jon Jones vs. Alexander Gustafsson (UFC 165)</strong> — Un combat épique où Jones a été poussé à sa limite.</li>
+      <li><strong>Conor McGregor vs. Khabib Nurmagomedov (UFC 229)</strong> — Le combat le plus médiatisé, terminé par une victoire dominante de Khabib.</li>
+      <li><strong>Israel Adesanya vs. Kelvin Gastelum (UFC 236)</strong> — Un duel incroyable pour le titre intérimaire des poids moyens.</li>
+      <li><strong>Robbie Lawler vs. Rory MacDonald II (UFC 189)</strong> — L’un des combats les plus violents et mémorables de l’histoire.</li>
+      <li><strong>Anderson Silva vs. Chael Sonnen (UFC 117)</strong> — Silva renverse la situation après avoir été dominé tout le combat.</li>
+    </ul>
+  </section>
+
+  <input type="text" class="search" placeholder="Rechercher un combattant..." id="searchBar">
+
+  <div class="grid" id="fighters">
+
+    <!-- Jon Jones -->
+    <div class="card">
+      <img src="https://i.imgur.com/zT0H9QU.jpeg" alt="Jon Jones">
+      <div class="name">Jon Jones</div>
+      <div class="role">GOAT - Champion Lourd/Léger-Lourd</div>
+      <p>Considéré par beaucoup comme le meilleur combattant de tous les temps, Jon Jones possède un mélange unique de portée, de technique et de créativité.</p>
+    </div>
+
+    <!-- Khabib Nurmagomedov -->
+    <div class="card">
+      <img src="https://i.imgur.com/dDL8b4F.jpeg" alt="Khabib Nurmagomedov">
+      <div class="name">Khabib Nurmagomedov</div>
+      <div class="role">Champion Poids Léger</div>
+      <p>Invaincu en carrière (29-0), Khabib est célèbre pour son grappling destructeur et son contrôle total sur ses adversaires.</p>
+    </div>
+
+    <!-- Islam Makhachev -->
+    <div class="card">
+      <img src="https://i.imgur.com/PG42GdH.jpeg" alt="Islam Makhachev">
+      <div class="name">Islam Makhachev</div>
+      <div class="role">Champion Poids Léger</div>
+      <p>Successeur de Khabib, Islam combine une lutte d'élite avec une frappe en constante évolution.</p>
+    </div>
+
+    <!-- Khamzat Chimaev -->
+    <div class="card">
+      <img src="https://i.imgur.com/pF2UN3d.jpeg" alt="Khamzat Chimaev">
+      <div class="name">Khamzat Chimaev</div>
+      <div class="role">Poids Moyen / Mi-Lourd</div>
+      <p>Phénomène explosif, Chimaev s'est fait connaître pour ses victoires rapides et son style agressif.</p>
+    </div>
+
+    <!-- MVP (Michael Page) -->
+    <div class="card">
+      <img src="https://i.imgur.com/M8jM1vX.jpeg" alt="Michael Page">
+      <div class="name">Michael "Venom" Page</div>
+      <div class="role">Striker Spectaculaire</div>
+      <p>Connu pour son style non conventionnel et ses KO spectaculaires, MVP est un showman du MMA moderne.</p>
+    </div>
+
+      <!-- Daniel Cormier -->
+    <div class="card">
+      <img src="https://i.imgur.com/5Pz0o1U.jpeg" alt="Daniel Cormier">
+      <div class="name">Daniel Cormier</div>
+      <div class="role">Double Champion Lourd & Mi-Lourd</div>
+      <p>L'un des plus grands combattants de l'histoire, connu pour sa lutte olympique et sa puissance physique exceptionnelle.</p>
+    </div>
+
+  </div>
+</div>
+<footer>
+  © 2025 — Site UFC Legends
+</footer>
+
+<script>
+  const searchBar = document.getElementById('searchBar');
+  const cards = document.querySelectorAll('.card');
+
+  searchBar.addEventListener('input', () => {
+    const q = searchBar.value.toLowerCase();
+    cards.forEach(card => {
+      const name = card.querySelector('.name').textContent.toLowerCase();
+      card.style.display = name.includes(q) ? 'block' : 'none';
+    });
+  });
+
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if(e.isIntersecting){ e.target.style.opacity = 1; e.target.style.transform = 'translateY(0)'; }
+    });
+  },{threshold:0.2});
+
+  cards.forEach(card => {
+    card.style.opacity = 0;
+    card.style.transform = 'translateY(40px)';
+    card.style.transition = '0.6s ease';
+    observer.observe(card);
+  });
+</script>
+
+</body>
+</html>
